@@ -12,8 +12,21 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
-Add code here
+import numpy as np
 
+a = np.array([[3, 2, 5],
+              [1, 6, 4],
+              [7, 8, 9]])
+
+b = np.sort(a, axis=0)
+
+print("Original Array:")
+print(a)
+
+print("Sorted Array:")
+print(b)
 ## Output
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ad3131cc-7f4a-4ec9-b550-20081b43f861" />
 
 ## Result
+Thus, the NumPy program to sort the elements of each column in ascending order was executed successfully.
